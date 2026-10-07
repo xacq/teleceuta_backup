@@ -1,0 +1,7 @@
+# Bloqueo de IPs atacantes
+<RequireAll>
+  Require all granted
+  Require not ip 207.154.215.151
+  Require not ip 167.172.88.207
+  Require not ip 77.83.36.161
+</RequireAll>

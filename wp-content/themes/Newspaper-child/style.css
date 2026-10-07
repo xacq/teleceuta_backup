@@ -1,0 +1,13 @@
+/*
+Theme Name: Newspaper Child
+Theme URI: http://tagdiv.com
+Description: A child theme for the Newspaper theme by tagDiv.
+Author: tagDiv
+Author URI: http://themeforest.net/user/tagDiv/portfolio
+Template: Newspaper
+Version: 1.0
+Text Domain: newspaper-child
+*/
+
+/* Import parent theme styles */
+@import url("../Newspaper/style.css");
